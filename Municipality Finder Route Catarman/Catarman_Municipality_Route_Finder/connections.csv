@@ -1,0 +1,20 @@
+from_id,to_id,road_name,evidence_section,evidence_note
+N01,N02,Bonifacio Street,BIR 2024 ACACIA,Bonifacio Street is listed from Roxas Street to M.L. Quezon Street; selected intermediate crossing.
+N02,N03,Bonifacio Street,BIR 2024 ACACIA,Bonifacio Street is listed from Roxas Street to M.L. Quezon Street; selected intermediate crossing.
+N03,N04,Bonifacio Street,BIR 2024 ACACIA,Bonifacio Street is listed from Roxas Street to M.L. Quezon Street.
+N05,N06,Anunciacion Street,BIR 2024 ACACIA,Anunciacion Street is listed from Roxas Street to J.P. Laurel Street.
+N07,N08,J.P. Rizal Street,BIR 2024 ACACIA,J.P. Rizal Street is listed from Roxas Street to M.L. Quezon Street; selected intermediate crossing.
+N08,N09,J.P. Rizal Street,BIR 2024 ACACIA,J.P. Rizal Street is listed from Roxas Street to M.L. Quezon Street.
+N10,N11,E.T. Balite Street,BIR 2024 ACACIA,E.T. Balite Street is listed from Roxas Street to M.L. Quezon Street.
+N12,N13,Mabini Street,BIR 2024 ACACIA,Mabini Street is listed from Roxas Street to J.P. Laurel Street.
+N01,N05,Roxas Street,BIR 2024 ACACIA,Roxas Street is listed from Bonifacio Street to Mabini Street; Anunciacion Street is also listed from Roxas to J.P. Laurel.
+N05,N07,Roxas Street,BIR 2024 ACACIA,Roxas Street is listed from Bonifacio Street to Mabini Street; J.P. Rizal Street is listed from Roxas to M.L. Quezon.
+N07,N10,Roxas Street,BIR 2024 ACACIA,Roxas Street is listed from Bonifacio Street to Mabini Street; E.T. Balite Street is listed from Roxas to M.L. Quezon.
+N10,N12,Roxas Street,BIR 2024 ACACIA,Roxas Street is listed from Bonifacio Street to Mabini Street; Mabini Street is listed from Roxas to J.P. Laurel.
+N02,N06,J.P. Laurel Street,BIR 2024 ACACIA,J.P. Laurel Street is listed from Bonifacio Street to Mabini Street; Anunciacion Street ends at J.P. Laurel.
+N06,N13,J.P. Laurel Street,BIR 2024 ACACIA,J.P. Laurel Street is listed from Bonifacio Street to Mabini Street.
+N13,N15,J.P. Laurel Street,BIR 2024 ACACIA + POBLACION*,Acacia J.P. Laurel extent ends at Mabini; Poblacion J. Laurel extent runs from Jacinto to Mabini, sharing N13.
+N03,N08,Osmena Street,BIR 2024 ACACIA,Osmena Street is listed from Bonifacio Street to J.P. Rizal Street.
+N08,N14,Osmena Street,BIR 2024 POBLACION*,Osmena Street is listed from E. Jacinto Street to J.P. Rizal Street.
+N04,N09,M.L. Quezon Street,BIR 2024 ACACIA,M.L. Quezon Street is listed from Bonifacio Street to Balite Street; J.P. Rizal is a selected intermediate crossing.
+N09,N11,M.L. Quezon Street,BIR 2024 ACACIA,M.L. Quezon Street is listed from Bonifacio Street to Balite Street; E.T. Balite Street reaches M.L. Quezon.

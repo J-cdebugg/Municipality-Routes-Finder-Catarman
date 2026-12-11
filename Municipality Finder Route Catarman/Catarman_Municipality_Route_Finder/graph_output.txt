@@ -1,0 +1,38 @@
+GRAPH VALIDATION: PASSED
+Municipality: Catarman, Northern Samar
+Study area: Selected central Catarman street intersections
+Nodes: 15 | Undirected edges: 19
+
+LOCATIONS
+N01: Bonifacio Street × Roxas Street [ACACIA]
+N02: Bonifacio Street × J.P. Laurel Street [ACACIA]
+N03: Bonifacio Street × Osmeña Street [ACACIA]
+N04: Bonifacio Street × M.L. Quezon Street [ACACIA]
+N05: Anunciacion Street × Roxas Street [ACACIA]
+N06: Anunciacion Street × J.P. Laurel Street [ACACIA]
+N07: J.P. Rizal Street × Roxas Street [ACACIA]
+N08: J.P. Rizal Street × Osmeña Street [ACACIA + POBLACION*]
+N09: J.P. Rizal Street × M.L. Quezon Street [ACACIA]
+N10: E.T. Balite Street × Roxas Street [ACACIA]
+N11: E.T. Balite Street × M.L. Quezon Street [ACACIA]
+N12: Mabini Street × Roxas Street [ACACIA]
+N13: Mabini Street × J.P. Laurel Street [ACACIA + POBLACION*]
+N14: E. Jacinto Street × Osmeña Street [POBLACION*]
+N15: Jacinto Street × J.P. Laurel Street [POBLACION*]
+
+ADJACENCY LIST
+N01: N02, N05
+N02: N01, N03, N06
+N03: N02, N04, N08
+N04: N03, N09
+N05: N01, N06, N07
+N06: N02, N05, N13
+N07: N05, N08, N10
+N08: N03, N07, N09, N14
+N09: N04, N08, N11
+N10: N07, N11, N12
+N11: N09, N10
+N12: N10, N13
+N13: N06, N12, N15
+N14: N08
+N15: N13

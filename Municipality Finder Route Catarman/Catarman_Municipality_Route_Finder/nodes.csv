@@ -1,0 +1,16 @@
+node_id,location,source_section,source_note
+N01,Bonifacio Street x Roxas Street,ACACIA,Intersection inferred from the Bonifacio and Roxas street extents.
+N02,Bonifacio Street x J.P. Laurel Street,ACACIA,Intersection inferred from the Bonifacio and J.P. Laurel street extents.
+N03,Bonifacio Street x Osmena Street,ACACIA,Intersection inferred from the Bonifacio and Osmena street extents.
+N04,Bonifacio Street x M.L. Quezon Street,ACACIA,Intersection inferred from the Bonifacio and M.L. Quezon street extents.
+N05,Anunciacion Street x Roxas Street,ACACIA,Intersection inferred from the Anunciacion and Roxas street extents.
+N06,Anunciacion Street x J.P. Laurel Street,ACACIA,Intersection inferred from the Anunciacion and J.P. Laurel street extents.
+N07,J.P. Rizal Street x Roxas Street,ACACIA,Intersection inferred from the J.P. Rizal and Roxas street extents.
+N08,J.P. Rizal Street x Osmena Street,ACACIA + POBLACION*,Shared junction between the two BIR-listed Osmena Street corridor extents.
+N09,J.P. Rizal Street x M.L. Quezon Street,ACACIA,Intersection inferred from the J.P. Rizal and M.L. Quezon street extents.
+N10,E.T. Balite Street x Roxas Street,ACACIA,Intersection inferred from the E.T. Balite and Roxas street extents.
+N11,E.T. Balite Street x M.L. Quezon Street,ACACIA,Intersection inferred from the E.T. Balite and M.L. Quezon street extents.
+N12,Mabini Street x Roxas Street,ACACIA,Intersection inferred from the Mabini and Roxas street extents.
+N13,Mabini Street x J.P. Laurel Street,ACACIA + POBLACION*,Shared junction between the ACACIA and POBLACION* J. Laurel/Mabini corridor descriptions.
+N14,E. Jacinto Street x Osmena Street,POBLACION*,Intersection at the E. Jacinto endpoint of the BIR-listed Osmena Street corridor.
+N15,Jacinto Street x J.P. Laurel Street,POBLACION*,Intersection at the Jacinto endpoint of the BIR-listed J. Laurel corridor; J. Laurel is standardized as J.P. Laurel.

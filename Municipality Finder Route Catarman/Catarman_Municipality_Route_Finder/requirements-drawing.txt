@@ -1,0 +1,2 @@
+# Optional dependency used only to regenerate docs/graph_diagram.png and .svg.
+matplotlib>=3.7

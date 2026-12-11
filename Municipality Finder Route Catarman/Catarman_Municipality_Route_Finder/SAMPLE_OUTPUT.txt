@@ -1,0 +1,19 @@
+============================================================================
+CATARMAN MUNICIPALITY ROUTE FINDER — DEMONSTRATION
+============================================================================
+Starting point: Bonifacio Street × Roxas Street
+Destination: Jacinto Street × J.P. Laurel Street
+
+1. BREADTH-FIRST SEARCH (BFS)
+Bonifacio Street × Roxas Street -> Bonifacio Street × J.P. Laurel Street -> Anunciacion Street × J.P. Laurel Street -> Mabini Street × J.P. Laurel Street -> Jacinto Street × J.P. Laurel Street
+Edges in route: 4
+
+2. DEPTH-FIRST SEARCH (DFS)
+Bonifacio Street × Roxas Street -> Bonifacio Street × J.P. Laurel Street -> Bonifacio Street × Osmeña Street -> Bonifacio Street × M.L. Quezon Street -> J.P. Rizal Street × M.L. Quezon Street -> J.P. Rizal Street × Osmeña Street -> J.P. Rizal Street × Roxas Street -> Anunciacion Street × Roxas Street -> Anunciacion Street × J.P. Laurel Street -> Mabini Street × J.P. Laurel Street -> Jacinto Street × J.P. Laurel Street
+Edges in route: 10
+
+3. NO-ROUTE TEST (separate disconnected test graph)
+BFS: No route found (expected).
+DFS: No route found (expected).
+
+Note: The no-route fixture is for testing behavior; it is not part of the Catarman map.

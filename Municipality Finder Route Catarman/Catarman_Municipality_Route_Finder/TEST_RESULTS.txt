@@ -1,0 +1,30 @@
+test_bfs_and_dfs_handle_start_equal_to_goal (test_project.AlgorithmTests.test_bfs_and_dfs_handle_start_equal_to_goal) ... ok
+test_bfs_finds_a_valid_catarman_route (test_project.AlgorithmTests.test_bfs_finds_a_valid_catarman_route) ... ok
+test_bfs_finds_fewest_edges (test_project.AlgorithmTests.test_bfs_finds_fewest_edges) ... ok
+test_both_algorithms_return_none_for_unknown_nodes (test_project.AlgorithmTests.test_both_algorithms_return_none_for_unknown_nodes) ... ok
+test_both_algorithms_return_none_when_no_route_exists (test_project.AlgorithmTests.test_both_algorithms_return_none_when_no_route_exists) ... ok
+test_demo_bfs_route_uses_fewer_edges_than_demo_dfs_route (test_project.AlgorithmTests.test_demo_bfs_route_uses_fewer_edges_than_demo_dfs_route) ... ok
+test_dfs_finds_a_valid_catarman_route (test_project.AlgorithmTests.test_dfs_finds_a_valid_catarman_route) ... ok
+test_all_edges_are_undirected_and_symmetric (test_project.GraphDataTests.test_all_edges_are_undirected_and_symmetric) ... ok
+test_catarman_graph_is_connected (test_project.GraphDataTests.test_catarman_graph_is_connected) ... ok
+test_connections_csv_matches_python_graph (test_project.GraphDataTests.test_connections_csv_matches_python_graph) ... ok
+test_each_edge_has_source_metadata (test_project.GraphDataTests.test_each_edge_has_source_metadata) ... ok
+test_expected_edge_count (test_project.GraphDataTests.test_expected_edge_count) ... ok
+test_graph_validation_function (test_project.GraphDataTests.test_graph_validation_function) ... ok
+test_json_graph_matches_python_graph (test_project.GraphDataTests.test_json_graph_matches_python_graph) ... ok
+test_minimum_number_of_locations (test_project.GraphDataTests.test_minimum_number_of_locations) ... ok
+test_nodes_csv_matches_python_graph (test_project.GraphDataTests.test_nodes_csv_matches_python_graph) ... ok
+test_algorithm_prompt_retries_after_invalid_choice (test_project.InputValidationTests.test_algorithm_prompt_retries_after_invalid_choice) ... ok
+test_prompt_retries_after_unknown_location (test_project.InputValidationTests.test_prompt_retries_after_unknown_location) ... ok
+test_resolve_location_by_exact_name (test_project.InputValidationTests.test_resolve_location_by_exact_name) ... ok
+test_resolve_location_by_id (test_project.InputValidationTests.test_resolve_location_by_id) ... ok
+test_resolve_location_by_list_number (test_project.InputValidationTests.test_resolve_location_by_list_number) ... ok
+test_unknown_location_is_rejected (test_project.InputValidationTests.test_unknown_location_is_rejected) ... ok
+test_connection_list_uses_names_not_internal_codes (test_project.UserInterfaceTests.test_connection_list_uses_names_not_internal_codes) ... ok
+test_location_list_uses_names_not_internal_codes (test_project.UserInterfaceTests.test_location_list_uses_names_not_internal_codes) ... ok
+test_route_uses_names_not_internal_codes (test_project.UserInterfaceTests.test_route_uses_names_not_internal_codes) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.001s
+
+OK

@@ -1,0 +1,37 @@
+{
+  "municipality": "Catarman, Northern Samar",
+  "study_area": "Selected central Catarman street intersections",
+  "graph_type": "undirected, unweighted adjacency-list graph",
+  "nodes": [
+    {"id":"N01","name":"Bonifacio Street × Roxas Street","source_section":"ACACIA"},
+    {"id":"N02","name":"Bonifacio Street × J.P. Laurel Street","source_section":"ACACIA"},
+    {"id":"N03","name":"Bonifacio Street × Osmeña Street","source_section":"ACACIA"},
+    {"id":"N04","name":"Bonifacio Street × M.L. Quezon Street","source_section":"ACACIA"},
+    {"id":"N05","name":"Anunciacion Street × Roxas Street","source_section":"ACACIA"},
+    {"id":"N06","name":"Anunciacion Street × J.P. Laurel Street","source_section":"ACACIA"},
+    {"id":"N07","name":"J.P. Rizal Street × Roxas Street","source_section":"ACACIA"},
+    {"id":"N08","name":"J.P. Rizal Street × Osmeña Street","source_section":"ACACIA + POBLACION*"},
+    {"id":"N09","name":"J.P. Rizal Street × M.L. Quezon Street","source_section":"ACACIA"},
+    {"id":"N10","name":"E.T. Balite Street × Roxas Street","source_section":"ACACIA"},
+    {"id":"N11","name":"E.T. Balite Street × M.L. Quezon Street","source_section":"ACACIA"},
+    {"id":"N12","name":"Mabini Street × Roxas Street","source_section":"ACACIA"},
+    {"id":"N13","name":"Mabini Street × J.P. Laurel Street","source_section":"ACACIA + POBLACION*"},
+    {"id":"N14","name":"E. Jacinto Street × Osmeña Street","source_section":"POBLACION*"},
+    {"id":"N15","name":"Jacinto Street × J.P. Laurel Street","source_section":"POBLACION*"}
+  ],
+  "edges": [
+    ["N01","N02","Bonifacio Street"], ["N02","N03","Bonifacio Street"], ["N03","N04","Bonifacio Street"],
+    ["N05","N06","Anunciacion Street"], ["N07","N08","J.P. Rizal Street"], ["N08","N09","J.P. Rizal Street"],
+    ["N10","N11","E.T. Balite Street"], ["N12","N13","Mabini Street"],
+    ["N01","N05","Roxas Street"], ["N05","N07","Roxas Street"], ["N07","N10","Roxas Street"], ["N10","N12","Roxas Street"],
+    ["N02","N06","J.P. Laurel Street"], ["N06","N13","J.P. Laurel Street"], ["N13","N15","J.P. Laurel Street"],
+    ["N03","N08","Osmeña Street"], ["N08","N14","Osmeña Street"],
+    ["N04","N09","M.L. Quezon Street"], ["N09","N11","M.L. Quezon Street"]
+  ],
+  "assumptions": [
+    "All modeled edges are treated as two-way.",
+    "All edges have equal cost; distance and travel time are not modeled.",
+    "The diagram is topological and not drawn to scale.",
+    "The BIR zonal-value schedule is used as street-corridor evidence, not as a road-centerline survey."
+  ]
+}
