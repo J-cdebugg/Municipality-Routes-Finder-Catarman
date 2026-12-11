@@ -221,21 +221,3 @@ Bonifacio Street × Roxas Street -> Bonifacio Street × J.P. Laurel Street
 -> Jacinto Street × J.P. Laurel Street
 ```
 
-## 10. GitHub submission
-
-The assignment asks the team to create a shared GitHub repository, make meaningful commits, and submit the repository link using the class submission method. After creating an empty repository on GitHub, run these commands from this project folder (replace the URL with the group's own repository URL):
-
-```bash
-git init
-git add .
-git commit -m "Complete Catarman municipality route finder"
-git branch -M main
-git remote add origin YOUR_GROUP_REPOSITORY_URL
-git push -u origin main
-```
-
-Do not invent commit hashes or contribution records. Each group member should make their own meaningful commit(s), and the team should complete `CONTRIBUTIONS.md` with the real names, work performed, dates, and commit IDs.
-
-## 11. Source references
-
-The specific documents and the limits of what they establish are listed in `SOURCES.md`.
